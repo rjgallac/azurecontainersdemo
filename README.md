@@ -14,3 +14,9 @@ http://ghcr.io/rjgallac/azurecontainersdemo/azurecontainersdemobackend
 deploy
 
 az deployment group create --resource-group rg-azurecontainerappdemo --template-file infra.bicep
+
+to remove
+
+az group delete --name rg-azurecontainerappdemo
+
+az deployment group delete --resource-group rg-azurecontainerappdemo --name infra
